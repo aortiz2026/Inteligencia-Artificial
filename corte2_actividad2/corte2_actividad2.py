@@ -58,7 +58,7 @@ for casilla in orden:
     if casilla not in (inicio, meta):
         casillas[casilla].config(bg="lightblue")
     ventana.update()
-    time.sleep(0.03)
+    time.sleep(0.1)
 
 for casilla in camino[1:-1]:
     casillas[casilla].config(bg="yellow")
