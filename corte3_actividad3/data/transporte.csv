@@ -1,0 +1,1001 @@
+fecha,dia_semana,hora,hora_pico,estacion,llueve,retraso
+2026-09-09,3,7,Si,Calle 76,No,Si
+2026-09-29,2,20,No,Portal Américas,No,No
+2026-09-07,1,20,No,Portal Norte,No,No
+2026-10-19,1,5,No,Portal Américas,No,No
+2026-10-22,4,12,No,Ricaurte,No,No
+2026-09-02,3,5,No,Portal Norte,Si,No
+2026-10-31,6,17,No,Portal Américas,No,No
+2026-10-17,6,5,No,Ricaurte,No,No
+2026-10-31,6,20,No,Ricaurte,No,No
+2026-10-14,3,12,No,Avenida Jiménez,No,No
+2026-09-27,7,22,No,Portal Américas,No,No
+2026-10-17,6,14,No,Portal Norte,Si,Si
+2026-10-17,6,21,No,Avenida Jiménez,Si,No
+2026-10-13,2,11,No,Calle 76,No,No
+2026-10-27,2,20,No,Ricaurte,No,No
+2026-09-03,4,20,No,Calle 100,Si,No
+2026-09-27,7,10,No,Calle 76,Si,No
+2026-10-20,2,16,No,Portal Norte,No,No
+2026-09-07,1,10,No,Ricaurte,No,No
+2026-10-17,6,5,No,Avenida Jiménez,No,No
+2026-10-25,7,17,No,Portal Américas,No,No
+2026-09-15,2,5,No,Calle 100,Si,No
+2026-10-06,2,12,No,Avenida Jiménez,Si,Si
+2026-10-25,7,16,No,Avenida Jiménez,No,No
+2026-10-09,5,5,No,Avenida Jiménez,Si,No
+2026-09-09,3,21,No,Ricaurte,No,No
+2026-09-04,5,20,No,Calle 76,Si,No
+2026-10-31,6,21,No,Avenida Jiménez,No,No
+2026-09-27,7,16,No,Portal Norte,Si,No
+2026-10-21,3,15,No,Avenida Jiménez,Si,Si
+2026-09-15,2,10,No,Ricaurte,Si,Si
+2026-09-06,7,22,No,Calle 76,No,No
+2026-10-14,3,7,Si,Portal Norte,No,Si
+2026-10-19,1,13,No,Calle 100,No,No
+2026-10-10,6,10,No,Calle 76,No,Si
+2026-09-11,5,13,No,Ricaurte,No,No
+2026-10-12,1,14,No,Avenida Jiménez,Si,Si
+2026-10-01,4,8,Si,Portal Norte,No,Si
+2026-09-27,7,11,No,Calle 76,No,No
+2026-10-17,6,21,No,Calle 100,Si,No
+2026-09-02,3,12,No,Portal Norte,No,No
+2026-10-17,6,10,No,Avenida Jiménez,Si,No
+2026-09-28,1,22,No,Calle 100,Si,No
+2026-10-04,7,19,No,Calle 100,Si,No
+2026-09-26,6,15,No,Portal Américas,Si,No
+2026-10-18,7,14,No,Calle 100,No,No
+2026-09-20,7,7,No,Portal Norte,No,No
+2026-09-20,7,10,No,Avenida Jiménez,Si,Si
+2026-09-01,2,22,No,Portal Norte,Si,No
+2026-10-28,3,19,Si,Calle 100,Si,Si
+2026-09-03,4,17,Si,Calle 100,No,Si
+2026-10-07,3,18,Si,Ricaurte,No,Si
+2026-10-31,6,17,No,Calle 76,Si,No
+2026-09-21,1,17,Si,Calle 76,No,Si
+2026-10-25,7,15,No,Ricaurte,No,No
+2026-09-14,1,13,No,Portal Américas,No,No
+2026-10-30,5,22,No,Calle 76,Si,No
+2026-10-20,2,22,No,Calle 100,No,No
+2026-09-06,7,9,No,Calle 100,No,No
+2026-09-14,1,13,No,Calle 76,Si,No
+2026-09-17,4,16,No,Calle 76,No,No
+2026-09-16,3,20,No,Calle 100,Si,No
+2026-09-07,1,15,No,Portal Norte,No,Si
+2026-10-26,1,9,No,Calle 100,No,No
+2026-10-08,4,17,Si,Portal Norte,Si,Si
+2026-10-07,3,7,Si,Calle 76,No,No
+2026-10-07,3,22,No,Portal Norte,No,No
+2026-09-07,1,6,Si,Calle 76,No,No
+2026-09-01,2,7,Si,Avenida Jiménez,No,No
+2026-10-21,3,6,Si,Calle 100,No,No
+2026-10-08,4,18,Si,Calle 100,No,Si
+2026-10-14,3,12,No,Calle 100,Si,No
+2026-09-28,1,17,Si,Ricaurte,No,Si
+2026-10-16,5,20,No,Calle 76,No,No
+2026-09-21,1,6,Si,Portal Norte,No,No
+2026-10-30,5,14,No,Portal Américas,Si,Si
+2026-09-26,6,15,No,Avenida Jiménez,No,Si
+2026-09-21,1,19,Si,Portal Norte,No,Si
+2026-10-10,6,22,No,Portal Américas,No,No
+2026-09-17,4,10,No,Ricaurte,No,No
+2026-09-16,3,16,No,Portal Norte,No,Si
+2026-10-19,1,19,Si,Portal Norte,Si,Si
+2026-09-22,2,12,No,Avenida Jiménez,No,Si
+2026-09-12,6,15,No,Ricaurte,No,No
+2026-09-07,1,22,No,Ricaurte,Si,No
+2026-09-06,7,12,No,Calle 100,No,No
+2026-09-26,6,7,No,Calle 76,Si,No
+2026-10-17,6,7,No,Portal Norte,Si,Si
+2026-10-19,1,16,No,Avenida Jiménez,No,No
+2026-09-10,4,8,Si,Ricaurte,No,Si
+2026-10-31,6,10,No,Calle 100,No,No
+2026-10-23,5,15,No,Calle 76,No,No
+2026-10-24,6,14,No,Calle 100,No,No
+2026-10-29,4,6,Si,Calle 76,Si,Si
+2026-10-29,4,22,No,Portal Américas,Si,Si
+2026-09-20,7,18,No,Ricaurte,No,Si
+2026-10-26,1,12,No,Calle 76,No,No
+2026-09-29,2,18,Si,Ricaurte,No,Si
+2026-10-25,7,22,No,Avenida Jiménez,No,No
+2026-09-22,2,10,No,Calle 76,No,Si
+2026-10-12,1,18,Si,Ricaurte,No,Si
+2026-09-23,3,9,No,Ricaurte,No,No
+2026-10-24,6,13,No,Avenida Jiménez,Si,No
+2026-10-10,6,7,No,Calle 100,No,Si
+2026-10-04,7,15,No,Ricaurte,Si,No
+2026-10-30,5,12,No,Calle 100,No,No
+2026-10-01,4,12,No,Portal Américas,No,No
+2026-10-10,6,13,No,Portal Américas,No,Si
+2026-09-05,6,21,No,Portal Américas,No,No
+2026-10-20,2,11,No,Calle 76,No,No
+2026-10-25,7,22,No,Calle 76,No,No
+2026-10-18,7,19,No,Ricaurte,No,No
+2026-10-28,3,21,No,Ricaurte,No,No
+2026-09-17,4,18,Si,Calle 100,Si,Si
+2026-10-21,3,6,Si,Avenida Jiménez,Si,Si
+2026-10-11,7,16,No,Avenida Jiménez,Si,No
+2026-10-05,1,6,Si,Ricaurte,No,No
+2026-10-11,7,8,No,Calle 76,Si,No
+2026-09-09,3,7,Si,Avenida Jiménez,No,No
+2026-09-25,5,18,Si,Avenida Jiménez,No,No
+2026-09-29,2,9,No,Ricaurte,No,No
+2026-09-08,2,18,Si,Ricaurte,Si,Si
+2026-09-08,2,14,No,Calle 76,No,No
+2026-10-06,2,5,No,Calle 100,Si,No
+2026-09-02,3,5,No,Portal Américas,Si,Si
+2026-09-17,4,11,No,Calle 100,No,No
+2026-09-13,7,13,No,Calle 76,Si,No
+2026-10-24,6,19,No,Calle 100,Si,Si
+2026-09-27,7,8,No,Calle 100,Si,No
+2026-09-14,1,14,No,Portal Norte,No,No
+2026-10-18,7,5,No,Ricaurte,No,No
+2026-10-19,1,9,No,Portal Norte,Si,Si
+2026-10-22,4,14,No,Avenida Jiménez,Si,No
+2026-10-19,1,21,No,Calle 76,No,No
+2026-10-16,5,19,Si,Calle 76,No,Si
+2026-09-22,2,20,No,Portal Norte,Si,No
+2026-09-25,5,11,No,Ricaurte,No,No
+2026-10-11,7,21,No,Calle 100,No,No
+2026-10-04,7,18,No,Portal Américas,Si,No
+2026-09-20,7,10,No,Avenida Jiménez,Si,No
+2026-09-13,7,16,No,Ricaurte,No,No
+2026-10-08,4,18,Si,Avenida Jiménez,No,No
+2026-10-08,4,7,Si,Avenida Jiménez,Si,Si
+2026-10-12,1,14,No,Portal Américas,No,No
+2026-10-11,7,9,No,Portal Américas,No,No
+2026-10-25,7,10,No,Portal Norte,Si,Si
+2026-10-29,4,13,No,Portal Américas,No,No
+2026-10-05,1,14,No,Calle 100,No,No
+2026-10-02,5,10,No,Avenida Jiménez,Si,Si
+2026-10-03,6,8,No,Portal Américas,Si,No
+2026-09-23,3,7,Si,Portal Américas,No,Si
+2026-10-03,6,10,No,Portal Américas,No,No
+2026-10-15,4,13,No,Ricaurte,No,No
+2026-09-14,1,12,No,Calle 76,No,Si
+2026-10-15,4,21,No,Portal Américas,No,No
+2026-10-06,2,6,Si,Calle 100,No,No
+2026-10-16,5,22,No,Calle 76,No,No
+2026-09-15,2,17,Si,Ricaurte,No,Si
+2026-10-21,3,13,No,Ricaurte,No,No
+2026-09-17,4,12,No,Portal Américas,No,No
+2026-10-26,1,17,Si,Calle 76,No,No
+2026-09-16,3,13,No,Calle 100,No,No
+2026-09-11,5,19,Si,Ricaurte,Si,Si
+2026-10-31,6,13,No,Avenida Jiménez,Si,Si
+2026-10-20,2,9,No,Portal Américas,No,No
+2026-10-19,1,17,Si,Calle 100,No,No
+2026-10-16,5,14,No,Portal Norte,No,No
+2026-09-21,1,20,No,Portal Norte,No,Si
+2026-10-22,4,5,No,Calle 100,Si,Si
+2026-10-16,5,21,No,Portal Américas,Si,No
+2026-10-13,2,13,No,Portal Norte,Si,No
+2026-09-07,1,12,No,Avenida Jiménez,No,No
+2026-09-25,5,10,No,Calle 100,No,No
+2026-09-30,3,22,No,Ricaurte,No,No
+2026-10-16,5,13,No,Calle 76,No,No
+2026-10-29,4,11,No,Portal Norte,No,Si
+2026-09-01,2,20,No,Calle 76,No,No
+2026-09-19,6,11,No,Avenida Jiménez,No,No
+2026-10-19,1,9,No,Portal Norte,No,No
+2026-10-27,2,22,No,Portal Norte,Si,Si
+2026-09-09,3,7,Si,Avenida Jiménez,Si,Si
+2026-10-28,3,5,No,Portal Norte,Si,Si
+2026-10-24,6,9,No,Portal Norte,No,No
+2026-09-28,1,7,Si,Calle 100,No,Si
+2026-09-09,3,13,No,Portal Américas,No,No
+2026-09-25,5,15,No,Portal Américas,No,No
+2026-10-12,1,12,No,Calle 100,No,No
+2026-10-21,3,10,No,Calle 76,No,No
+2026-10-06,2,21,No,Portal Norte,No,No
+2026-10-05,1,11,No,Portal Américas,Si,No
+2026-10-13,2,7,Si,Portal Américas,No,No
+2026-10-17,6,7,No,Calle 76,No,No
+2026-09-10,4,6,Si,Calle 100,No,No
+2026-09-04,5,7,Si,Ricaurte,No,Si
+2026-09-07,1,15,No,Portal Norte,No,No
+2026-09-29,2,9,No,Avenida Jiménez,Si,No
+2026-09-29,2,5,No,Portal Américas,Si,Si
+2026-09-17,4,15,No,Portal Norte,No,Si
+2026-09-25,5,6,Si,Portal Américas,No,Si
+2026-09-09,3,13,No,Avenida Jiménez,No,No
+2026-09-20,7,8,No,Avenida Jiménez,No,No
+2026-09-14,1,15,No,Calle 76,Si,No
+2026-10-28,3,20,No,Portal Norte,No,No
+2026-09-29,2,21,No,Ricaurte,Si,No
+2026-10-08,4,21,No,Ricaurte,No,No
+2026-10-24,6,14,No,Portal Américas,No,No
+2026-09-25,5,21,No,Calle 76,No,No
+2026-09-09,3,7,Si,Portal Norte,No,No
+2026-10-12,1,22,No,Calle 76,No,No
+2026-09-23,3,13,No,Calle 76,Si,No
+2026-10-03,6,5,No,Ricaurte,No,No
+2026-10-29,4,15,No,Calle 76,Si,Si
+2026-09-18,5,20,No,Avenida Jiménez,No,No
+2026-09-25,5,7,Si,Ricaurte,No,Si
+2026-10-04,7,20,No,Ricaurte,No,No
+2026-10-15,4,15,No,Calle 76,Si,Si
+2026-09-20,7,19,No,Ricaurte,No,No
+2026-09-11,5,5,No,Calle 100,No,No
+2026-10-07,3,9,No,Portal Norte,No,No
+2026-10-31,6,6,No,Portal Norte,Si,No
+2026-10-16,5,8,Si,Calle 100,No,Si
+2026-10-07,3,21,No,Portal Américas,No,No
+2026-10-21,3,11,No,Portal Américas,No,No
+2026-09-28,1,5,No,Ricaurte,No,No
+2026-10-02,5,14,No,Calle 100,No,No
+2026-10-26,1,12,No,Avenida Jiménez,No,No
+2026-10-05,1,11,No,Avenida Jiménez,Si,Si
+2026-10-24,6,13,No,Avenida Jiménez,No,Si
+2026-10-05,1,17,Si,Ricaurte,No,Si
+2026-10-10,6,21,No,Ricaurte,Si,No
+2026-09-23,3,19,Si,Portal Norte,No,No
+2026-10-15,4,5,No,Ricaurte,No,No
+2026-10-03,6,15,No,Ricaurte,Si,No
+2026-10-06,2,14,No,Ricaurte,No,No
+2026-10-23,5,21,No,Avenida Jiménez,Si,No
+2026-09-20,7,19,No,Calle 76,No,No
+2026-10-08,4,9,No,Ricaurte,No,No
+2026-09-01,2,18,Si,Portal Américas,Si,Si
+2026-09-24,4,18,Si,Avenida Jiménez,No,No
+2026-10-28,3,5,No,Portal Norte,No,No
+2026-09-25,5,13,No,Avenida Jiménez,No,No
+2026-09-24,4,20,No,Calle 76,No,No
+2026-09-08,2,20,No,Calle 76,No,No
+2026-09-02,3,10,No,Calle 76,No,No
+2026-10-08,4,14,No,Avenida Jiménez,No,No
+2026-09-19,6,18,No,Portal Américas,No,No
+2026-10-20,2,20,No,Calle 100,Si,No
+2026-10-31,6,17,No,Portal Américas,No,Si
+2026-09-09,3,11,No,Calle 100,No,No
+2026-09-07,1,13,No,Calle 100,No,No
+2026-09-07,1,17,Si,Portal Américas,Si,Si
+2026-09-01,2,7,Si,Avenida Jiménez,Si,No
+2026-09-04,5,22,No,Calle 100,Si,No
+2026-09-04,5,8,Si,Portal Américas,Si,Si
+2026-10-24,6,8,No,Calle 76,Si,Si
+2026-10-01,4,6,Si,Calle 100,Si,Si
+2026-10-26,1,17,Si,Portal Norte,Si,Si
+2026-10-14,3,21,No,Avenida Jiménez,No,No
+2026-10-25,7,20,No,Portal Norte,No,No
+2026-10-28,3,11,No,Calle 100,Si,Si
+2026-10-18,7,22,No,Calle 76,No,No
+2026-10-22,4,22,No,Calle 100,Si,Si
+2026-10-02,5,8,Si,Portal Norte,Si,Si
+2026-10-30,5,13,No,Portal Norte,Si,No
+2026-09-20,7,8,No,Calle 100,Si,Si
+2026-10-16,5,12,No,Avenida Jiménez,No,No
+2026-09-13,7,18,No,Ricaurte,Si,No
+2026-09-04,5,22,No,Ricaurte,Si,Si
+2026-09-27,7,13,No,Calle 76,No,No
+2026-09-18,5,20,No,Calle 100,No,No
+2026-10-01,4,12,No,Calle 76,No,No
+2026-09-12,6,19,No,Ricaurte,No,Si
+2026-09-21,1,21,No,Portal Américas,No,No
+2026-10-22,4,11,No,Calle 76,Si,No
+2026-09-22,2,8,Si,Calle 100,No,No
+2026-09-15,2,7,Si,Portal Américas,Si,Si
+2026-09-04,5,10,No,Portal Américas,No,No
+2026-09-13,7,21,No,Ricaurte,Si,No
+2026-09-28,1,15,No,Portal Norte,No,No
+2026-10-23,5,12,No,Portal Norte,Si,Si
+2026-10-14,3,15,No,Calle 76,Si,No
+2026-09-25,5,5,No,Portal Norte,No,No
+2026-09-08,2,13,No,Calle 100,Si,No
+2026-09-23,3,7,Si,Portal Norte,Si,No
+2026-09-20,7,15,No,Calle 100,No,No
+2026-09-24,4,5,No,Portal Norte,No,No
+2026-09-24,4,12,No,Portal Norte,Si,Si
+2026-09-01,2,21,No,Calle 76,No,No
+2026-10-22,4,9,No,Ricaurte,No,No
+2026-10-14,3,21,No,Avenida Jiménez,Si,No
+2026-10-30,5,17,Si,Calle 76,No,No
+2026-10-06,2,9,No,Portal Norte,Si,No
+2026-09-12,6,12,No,Calle 100,No,No
+2026-09-02,3,13,No,Ricaurte,No,No
+2026-09-17,4,20,No,Calle 100,No,No
+2026-10-18,7,16,No,Portal Norte,Si,No
+2026-09-24,4,22,No,Ricaurte,Si,No
+2026-10-08,4,5,No,Ricaurte,No,No
+2026-09-09,3,9,No,Portal Norte,Si,Si
+2026-10-27,2,11,No,Avenida Jiménez,No,No
+2026-09-19,6,10,No,Calle 100,No,No
+2026-09-26,6,8,No,Ricaurte,No,No
+2026-10-13,2,5,No,Ricaurte,No,No
+2026-10-12,1,9,No,Avenida Jiménez,Si,No
+2026-10-27,2,8,Si,Avenida Jiménez,No,No
+2026-10-09,5,18,Si,Calle 76,No,Si
+2026-10-09,5,19,Si,Portal Norte,No,Si
+2026-09-03,4,5,No,Portal Norte,No,No
+2026-10-04,7,21,No,Calle 76,Si,Si
+2026-10-07,3,16,No,Avenida Jiménez,Si,Si
+2026-10-22,4,12,No,Portal Norte,Si,No
+2026-10-26,1,10,No,Portal Norte,No,No
+2026-09-21,1,18,Si,Portal Américas,No,Si
+2026-10-11,7,6,No,Ricaurte,No,No
+2026-09-23,3,14,No,Calle 76,No,No
+2026-09-16,3,21,No,Calle 100,No,No
+2026-09-08,2,21,No,Calle 100,Si,No
+2026-10-02,5,15,No,Portal Américas,No,No
+2026-09-02,3,20,No,Calle 100,No,No
+2026-10-31,6,10,No,Avenida Jiménez,Si,Si
+2026-09-16,3,15,No,Calle 76,Si,Si
+2026-10-14,3,19,Si,Portal Américas,No,Si
+2026-10-12,1,11,No,Avenida Jiménez,No,No
+2026-09-08,2,20,No,Calle 76,No,No
+2026-09-25,5,18,Si,Portal Norte,No,No
+2026-10-31,6,10,No,Avenida Jiménez,No,No
+2026-10-22,4,14,No,Calle 100,No,No
+2026-10-23,5,8,Si,Calle 76,No,Si
+2026-10-22,4,12,No,Ricaurte,Si,Si
+2026-09-01,2,22,No,Calle 100,No,No
+2026-10-13,2,10,No,Calle 76,Si,Si
+2026-10-20,2,22,No,Ricaurte,No,No
+2026-10-08,4,5,No,Ricaurte,No,No
+2026-10-21,3,6,Si,Ricaurte,Si,Si
+2026-10-03,6,22,No,Portal Norte,No,No
+2026-09-30,3,8,Si,Ricaurte,Si,Si
+2026-09-06,7,22,No,Portal Norte,Si,No
+2026-09-03,4,21,No,Calle 100,No,Si
+2026-10-25,7,14,No,Avenida Jiménez,No,No
+2026-09-11,5,9,No,Ricaurte,Si,No
+2026-10-20,2,22,No,Portal Américas,No,No
+2026-10-22,4,18,Si,Ricaurte,No,No
+2026-10-15,4,17,Si,Calle 100,No,No
+2026-09-24,4,9,No,Calle 76,Si,Si
+2026-09-12,6,7,No,Portal Américas,No,No
+2026-09-10,4,13,No,Calle 76,No,No
+2026-09-18,5,19,Si,Portal Norte,No,No
+2026-09-17,4,12,No,Calle 100,No,No
+2026-10-05,1,11,No,Ricaurte,No,No
+2026-09-16,3,9,No,Ricaurte,No,No
+2026-09-13,7,7,No,Portal Américas,No,No
+2026-10-13,2,6,Si,Portal Norte,Si,Si
+2026-09-27,7,9,No,Ricaurte,Si,Si
+2026-10-05,1,22,No,Portal Norte,No,No
+2026-09-09,3,14,No,Calle 100,Si,No
+2026-09-26,6,16,No,Portal Américas,No,No
+2026-10-16,5,9,No,Calle 76,No,No
+2026-09-06,7,21,No,Calle 76,No,No
+2026-09-02,3,14,No,Ricaurte,Si,Si
+2026-09-24,4,19,Si,Calle 76,Si,Si
+2026-10-24,6,15,No,Calle 100,No,No
+2026-10-11,7,8,No,Portal Norte,No,No
+2026-09-16,3,11,No,Ricaurte,Si,Si
+2026-10-29,4,11,No,Avenida Jiménez,Si,No
+2026-09-09,3,13,No,Portal Américas,No,No
+2026-10-22,4,11,No,Ricaurte,No,No
+2026-10-05,1,12,No,Calle 76,No,No
+2026-10-13,2,22,No,Ricaurte,No,No
+2026-09-18,5,18,Si,Avenida Jiménez,No,Si
+2026-10-13,2,9,No,Calle 100,Si,Si
+2026-10-19,1,6,Si,Avenida Jiménez,No,Si
+2026-10-17,6,22,No,Calle 76,No,Si
+2026-10-14,3,6,Si,Avenida Jiménez,No,Si
+2026-09-12,6,21,No,Calle 100,Si,Si
+2026-09-24,4,11,No,Calle 100,No,No
+2026-10-08,4,7,Si,Calle 76,No,Si
+2026-10-24,6,10,No,Calle 100,No,No
+2026-10-08,4,21,No,Portal Norte,Si,Si
+2026-09-26,6,21,No,Ricaurte,Si,Si
+2026-09-18,5,16,No,Avenida Jiménez,No,No
+2026-10-29,4,20,No,Portal Norte,No,No
+2026-10-18,7,15,No,Calle 100,Si,No
+2026-10-25,7,13,No,Portal Norte,Si,No
+2026-10-20,2,16,No,Avenida Jiménez,No,No
+2026-10-21,3,5,No,Ricaurte,Si,Si
+2026-10-07,3,21,No,Portal Norte,No,No
+2026-09-22,2,16,No,Ricaurte,No,No
+2026-10-08,4,7,Si,Avenida Jiménez,Si,Si
+2026-10-05,1,19,Si,Calle 76,Si,No
+2026-10-05,1,5,No,Calle 100,No,No
+2026-09-10,4,9,No,Ricaurte,No,No
+2026-10-26,1,21,No,Avenida Jiménez,No,No
+2026-10-25,7,13,No,Ricaurte,No,Si
+2026-09-05,6,12,No,Calle 76,No,No
+2026-10-07,3,7,Si,Portal Norte,Si,Si
+2026-10-30,5,13,No,Avenida Jiménez,No,No
+2026-10-06,2,13,No,Calle 100,No,Si
+2026-10-17,6,20,No,Portal Norte,Si,No
+2026-10-21,3,11,No,Ricaurte,No,No
+2026-09-22,2,14,No,Ricaurte,No,Si
+2026-10-23,5,16,No,Portal Américas,No,Si
+2026-09-21,1,18,Si,Portal Américas,No,No
+2026-09-03,4,21,No,Avenida Jiménez,No,No
+2026-09-13,7,12,No,Portal Norte,Si,Si
+2026-10-08,4,21,No,Portal Norte,Si,Si
+2026-09-13,7,6,No,Calle 76,No,No
+2026-10-10,6,16,No,Calle 100,Si,Si
+2026-10-02,5,6,Si,Calle 100,No,No
+2026-09-03,4,5,No,Calle 100,No,No
+2026-09-12,6,6,No,Ricaurte,No,No
+2026-09-19,6,12,No,Avenida Jiménez,Si,Si
+2026-09-26,6,7,No,Calle 100,Si,Si
+2026-10-14,3,14,No,Ricaurte,No,No
+2026-09-24,4,5,No,Avenida Jiménez,No,No
+2026-10-13,2,18,Si,Portal Américas,Si,Si
+2026-09-05,6,18,No,Calle 100,Si,No
+2026-10-02,5,22,No,Ricaurte,No,No
+2026-10-18,7,19,No,Ricaurte,No,No
+2026-09-18,5,21,No,Calle 76,Si,No
+2026-09-26,6,22,No,Calle 76,No,No
+2026-10-09,5,6,Si,Avenida Jiménez,No,No
+2026-09-15,2,21,No,Avenida Jiménez,No,No
+2026-10-30,5,15,No,Portal Américas,Si,Si
+2026-10-26,1,18,Si,Portal Norte,Si,Si
+2026-10-26,1,5,No,Calle 76,Si,No
+2026-09-20,7,17,No,Portal Norte,No,No
+2026-10-08,4,6,Si,Calle 100,Si,Si
+2026-09-08,2,7,Si,Calle 100,Si,Si
+2026-09-27,7,15,No,Calle 100,No,No
+2026-10-15,4,10,No,Ricaurte,Si,No
+2026-09-24,4,14,No,Calle 76,No,No
+2026-10-04,7,19,No,Portal Norte,No,No
+2026-09-15,2,6,Si,Ricaurte,No,No
+2026-09-16,3,17,Si,Avenida Jiménez,No,No
+2026-10-17,6,14,No,Portal Américas,Si,No
+2026-09-01,2,14,No,Avenida Jiménez,No,No
+2026-09-10,4,5,No,Calle 76,No,No
+2026-10-26,1,21,No,Avenida Jiménez,No,No
+2026-09-08,2,14,No,Ricaurte,Si,Si
+2026-09-01,2,14,No,Portal Norte,Si,No
+2026-10-03,6,12,No,Ricaurte,Si,No
+2026-10-30,5,13,No,Avenida Jiménez,No,No
+2026-09-04,5,8,Si,Ricaurte,Si,Si
+2026-09-11,5,9,No,Calle 76,No,No
+2026-09-05,6,11,No,Portal Norte,Si,Si
+2026-10-17,6,5,No,Portal Norte,No,Si
+2026-10-05,1,15,No,Calle 76,No,No
+2026-10-06,2,11,No,Avenida Jiménez,No,No
+2026-10-08,4,22,No,Ricaurte,No,No
+2026-09-12,6,11,No,Avenida Jiménez,No,No
+2026-10-06,2,19,Si,Portal Norte,No,Si
+2026-09-08,2,5,No,Ricaurte,No,No
+2026-09-06,7,10,No,Calle 100,No,No
+2026-10-28,3,8,Si,Portal Norte,No,No
+2026-09-10,4,7,Si,Avenida Jiménez,No,Si
+2026-10-18,7,14,No,Calle 76,No,No
+2026-09-29,2,11,No,Calle 100,Si,Si
+2026-09-04,5,11,No,Portal Norte,Si,No
+2026-09-06,7,12,No,Calle 76,Si,Si
+2026-09-28,1,12,No,Portal Américas,No,No
+2026-10-19,1,11,No,Calle 76,No,No
+2026-10-19,1,17,Si,Portal Américas,No,Si
+2026-10-30,5,12,No,Avenida Jiménez,No,No
+2026-10-09,5,8,Si,Calle 100,No,No
+2026-09-28,1,13,No,Ricaurte,No,No
+2026-10-30,5,15,No,Calle 76,No,No
+2026-09-23,3,15,No,Avenida Jiménez,No,No
+2026-09-24,4,9,No,Calle 76,No,No
+2026-09-09,3,22,No,Portal Américas,Si,Si
+2026-09-30,3,9,No,Calle 100,No,Si
+2026-10-10,6,13,No,Calle 100,No,No
+2026-09-11,5,13,No,Avenida Jiménez,No,Si
+2026-09-10,4,22,No,Calle 76,No,No
+2026-10-25,7,9,No,Portal Américas,No,Si
+2026-09-12,6,20,No,Ricaurte,No,No
+2026-10-17,6,11,No,Portal Américas,No,No
+2026-09-24,4,21,No,Calle 76,Si,No
+2026-10-13,2,16,No,Calle 76,Si,Si
+2026-10-31,6,17,No,Portal Norte,No,No
+2026-10-16,5,11,No,Portal Norte,No,No
+2026-09-20,7,15,No,Ricaurte,No,No
+2026-10-20,2,6,Si,Calle 100,No,No
+2026-09-01,2,11,No,Portal Norte,No,No
+2026-10-03,6,13,No,Calle 100,No,No
+2026-09-20,7,21,No,Ricaurte,Si,No
+2026-10-26,1,22,No,Avenida Jiménez,No,No
+2026-10-01,4,10,No,Ricaurte,No,No
+2026-10-22,4,7,Si,Calle 76,No,Si
+2026-09-10,4,9,No,Calle 100,No,No
+2026-09-24,4,10,No,Portal Norte,No,Si
+2026-09-16,3,11,No,Portal Norte,No,No
+2026-09-13,7,15,No,Calle 100,Si,No
+2026-10-24,6,5,No,Calle 100,No,No
+2026-10-06,2,6,Si,Portal Norte,No,Si
+2026-09-23,3,9,No,Avenida Jiménez,No,No
+2026-10-13,2,14,No,Ricaurte,No,No
+2026-10-07,3,7,Si,Avenida Jiménez,No,Si
+2026-09-05,6,13,No,Portal Norte,Si,No
+2026-09-21,1,5,No,Calle 100,No,No
+2026-09-17,4,13,No,Calle 76,No,No
+2026-09-01,2,14,No,Calle 100,Si,Si
+2026-09-08,2,18,Si,Avenida Jiménez,Si,Si
+2026-09-23,3,20,No,Ricaurte,No,No
+2026-10-14,3,10,No,Calle 76,No,No
+2026-09-26,6,16,No,Ricaurte,Si,No
+2026-10-26,1,11,No,Avenida Jiménez,No,No
+2026-10-01,4,12,No,Portal Norte,Si,No
+2026-09-06,7,7,No,Portal Norte,Si,No
+2026-10-07,3,20,No,Portal Américas,No,No
+2026-10-21,3,10,No,Ricaurte,Si,No
+2026-09-01,2,17,Si,Ricaurte,Si,Si
+2026-10-18,7,19,No,Calle 100,Si,No
+2026-09-04,5,16,No,Calle 76,No,No
+2026-10-12,1,22,No,Calle 76,No,No
+2026-10-26,1,16,No,Calle 100,No,No
+2026-10-30,5,6,Si,Calle 76,Si,Si
+2026-10-22,4,10,No,Ricaurte,No,No
+2026-10-07,3,12,No,Ricaurte,No,No
+2026-09-11,5,21,No,Calle 100,No,No
+2026-09-08,2,15,No,Calle 76,No,No
+2026-09-22,2,9,No,Calle 100,Si,No
+2026-09-20,7,12,No,Ricaurte,Si,No
+2026-09-30,3,21,No,Ricaurte,No,No
+2026-10-10,6,21,No,Calle 76,Si,No
+2026-09-14,1,14,No,Portal Américas,No,No
+2026-10-23,5,15,No,Portal Norte,No,No
+2026-10-12,1,21,No,Portal Américas,No,No
+2026-09-29,2,19,Si,Ricaurte,No,Si
+2026-09-14,1,6,Si,Portal Norte,Si,Si
+2026-10-05,1,17,Si,Calle 100,No,Si
+2026-10-01,4,19,Si,Ricaurte,Si,Si
+2026-09-13,7,19,No,Avenida Jiménez,No,No
+2026-09-23,3,10,No,Ricaurte,No,No
+2026-10-20,2,5,No,Ricaurte,No,No
+2026-09-05,6,22,No,Calle 100,No,No
+2026-09-29,2,15,No,Portal Américas,No,No
+2026-10-18,7,19,No,Calle 76,No,No
+2026-10-03,6,8,No,Calle 100,No,No
+2026-09-28,1,20,No,Ricaurte,No,No
+2026-09-23,3,9,No,Ricaurte,No,No
+2026-10-22,4,11,No,Avenida Jiménez,Si,No
+2026-09-07,1,8,Si,Avenida Jiménez,No,Si
+2026-09-24,4,22,No,Calle 76,No,No
+2026-09-25,5,20,No,Portal Américas,No,No
+2026-10-16,5,14,No,Portal Américas,Si,Si
+2026-10-25,7,14,No,Calle 100,No,No
+2026-09-29,2,9,No,Avenida Jiménez,No,No
+2026-10-05,1,15,No,Calle 76,No,No
+2026-10-06,2,15,No,Portal Américas,Si,Si
+2026-10-08,4,19,Si,Calle 76,No,No
+2026-10-23,5,22,No,Calle 100,No,No
+2026-09-13,7,12,No,Portal Norte,No,No
+2026-10-19,1,6,Si,Calle 76,No,No
+2026-09-23,3,16,No,Calle 76,Si,No
+2026-10-13,2,18,Si,Calle 100,No,No
+2026-09-21,1,17,Si,Portal Américas,No,No
+2026-09-12,6,5,No,Avenida Jiménez,Si,No
+2026-09-23,3,12,No,Calle 100,No,No
+2026-09-21,1,17,Si,Calle 100,Si,Si
+2026-09-07,1,18,Si,Portal Norte,No,Si
+2026-09-27,7,9,No,Portal Norte,Si,No
+2026-10-23,5,10,No,Calle 76,No,No
+2026-09-21,1,22,No,Portal Américas,Si,No
+2026-09-18,5,11,No,Calle 100,No,No
+2026-10-05,1,10,No,Calle 100,No,No
+2026-10-04,7,9,No,Avenida Jiménez,No,No
+2026-10-09,5,15,No,Ricaurte,No,Si
+2026-10-20,2,10,No,Calle 100,No,No
+2026-10-08,4,20,No,Portal Norte,Si,Si
+2026-10-05,1,20,No,Ricaurte,No,No
+2026-10-16,5,9,No,Calle 76,Si,Si
+2026-09-05,6,17,No,Avenida Jiménez,No,No
+2026-10-27,2,11,No,Portal Américas,No,No
+2026-10-29,4,5,No,Portal Américas,Si,Si
+2026-09-18,5,21,No,Calle 100,No,No
+2026-10-23,5,8,Si,Avenida Jiménez,No,Si
+2026-10-16,5,21,No,Portal Américas,Si,No
+2026-09-18,5,9,No,Avenida Jiménez,No,No
+2026-10-30,5,17,Si,Avenida Jiménez,No,Si
+2026-10-06,2,11,No,Calle 100,No,No
+2026-09-16,3,5,No,Calle 100,Si,Si
+2026-10-21,3,19,Si,Ricaurte,No,Si
+2026-10-23,5,21,No,Portal Norte,No,No
+2026-10-21,3,13,No,Avenida Jiménez,No,No
+2026-10-15,4,16,No,Avenida Jiménez,No,No
+2026-09-04,5,21,No,Avenida Jiménez,No,No
+2026-10-04,7,16,No,Ricaurte,No,No
+2026-10-24,6,12,No,Portal Américas,Si,Si
+2026-10-31,6,9,No,Portal Norte,No,No
+2026-09-19,6,5,No,Avenida Jiménez,Si,Si
+2026-09-05,6,18,No,Portal Norte,No,No
+2026-10-03,6,8,No,Calle 100,Si,No
+2026-10-16,5,17,Si,Portal Américas,Si,Si
+2026-09-27,7,12,No,Ricaurte,No,No
+2026-10-17,6,15,No,Avenida Jiménez,No,Si
+2026-10-08,4,16,No,Portal Norte,No,No
+2026-10-27,2,11,No,Portal Norte,Si,No
+2026-09-06,7,5,No,Ricaurte,No,No
+2026-09-16,3,7,Si,Calle 76,No,No
+2026-10-07,3,18,Si,Ricaurte,No,Si
+2026-09-03,4,5,No,Calle 76,Si,No
+2026-09-15,2,13,No,Calle 76,No,No
+2026-09-04,5,13,No,Ricaurte,No,No
+2026-09-29,2,19,Si,Calle 76,Si,Si
+2026-09-21,1,21,No,Portal Américas,No,No
+2026-10-13,2,18,Si,Portal Américas,Si,Si
+2026-10-01,4,12,No,Calle 76,No,Si
+2026-09-10,4,20,No,Portal Norte,No,No
+2026-10-24,6,14,No,Ricaurte,No,No
+2026-10-03,6,9,No,Avenida Jiménez,No,No
+2026-10-17,6,15,No,Ricaurte,No,No
+2026-09-01,2,22,No,Calle 100,No,No
+2026-09-05,6,19,No,Calle 76,No,No
+2026-10-17,6,21,No,Portal Américas,No,No
+2026-09-08,2,8,Si,Portal Américas,No,No
+2026-10-11,7,19,No,Portal Norte,Si,No
+2026-09-22,2,6,Si,Calle 100,No,Si
+2026-09-08,2,6,Si,Portal Norte,Si,Si
+2026-10-19,1,11,No,Calle 100,Si,Si
+2026-10-26,1,11,No,Portal Norte,Si,Si
+2026-10-15,4,18,Si,Calle 76,Si,Si
+2026-10-07,3,12,No,Portal Norte,Si,Si
+2026-10-30,5,5,No,Avenida Jiménez,Si,No
+2026-10-24,6,20,No,Avenida Jiménez,No,No
+2026-09-05,6,10,No,Calle 100,Si,Si
+2026-10-11,7,18,No,Avenida Jiménez,No,No
+2026-10-03,6,9,No,Calle 100,No,No
+2026-10-31,6,6,No,Calle 76,No,No
+2026-09-21,1,11,No,Calle 100,No,No
+2026-10-28,3,21,No,Avenida Jiménez,No,No
+2026-10-17,6,5,No,Avenida Jiménez,No,No
+2026-10-21,3,14,No,Calle 100,No,No
+2026-09-25,5,6,Si,Avenida Jiménez,No,Si
+2026-09-02,3,9,No,Calle 100,No,No
+2026-10-27,2,14,No,Portal Américas,Si,No
+2026-10-04,7,15,No,Portal Norte,No,No
+2026-10-07,3,8,Si,Calle 100,No,Si
+2026-10-12,1,18,Si,Avenida Jiménez,Si,No
+2026-10-24,6,5,No,Portal Américas,No,No
+2026-09-10,4,18,Si,Calle 100,No,Si
+2026-10-10,6,18,No,Portal Américas,No,No
+2026-09-18,5,20,No,Ricaurte,No,No
+2026-10-24,6,8,No,Calle 76,No,No
+2026-10-05,1,13,No,Portal Américas,Si,Si
+2026-10-13,2,8,Si,Calle 76,No,Si
+2026-09-07,1,14,No,Calle 100,No,No
+2026-09-25,5,5,No,Avenida Jiménez,Si,No
+2026-10-20,2,22,No,Avenida Jiménez,No,No
+2026-10-20,2,12,No,Ricaurte,No,No
+2026-09-04,5,18,Si,Ricaurte,No,Si
+2026-09-03,4,19,Si,Portal Norte,No,No
+2026-09-23,3,6,Si,Portal Norte,No,No
+2026-10-08,4,14,No,Calle 76,No,Si
+2026-10-01,4,16,No,Calle 76,No,No
+2026-09-23,3,21,No,Calle 100,No,No
+2026-09-16,3,11,No,Calle 76,No,No
+2026-09-21,1,14,No,Ricaurte,No,No
+2026-09-17,4,12,No,Calle 100,No,No
+2026-09-06,7,13,No,Avenida Jiménez,No,No
+2026-10-23,5,22,No,Ricaurte,No,No
+2026-10-29,4,11,No,Calle 100,No,No
+2026-09-26,6,8,No,Portal Américas,No,No
+2026-10-17,6,14,No,Ricaurte,Si,No
+2026-09-06,7,7,No,Portal Norte,No,No
+2026-09-30,3,22,No,Avenida Jiménez,No,No
+2026-09-11,5,19,Si,Avenida Jiménez,Si,Si
+2026-09-01,2,12,No,Calle 76,No,No
+2026-09-19,6,14,No,Calle 76,No,No
+2026-09-04,5,5,No,Portal Norte,Si,No
+2026-09-29,2,6,Si,Calle 100,No,Si
+2026-10-13,2,14,No,Portal Norte,No,No
+2026-09-08,2,11,No,Portal Norte,No,No
+2026-09-09,3,5,No,Avenida Jiménez,Si,Si
+2026-09-15,2,20,No,Calle 100,Si,No
+2026-09-01,2,12,No,Calle 100,No,Si
+2026-09-09,3,15,No,Ricaurte,No,No
+2026-09-17,4,11,No,Avenida Jiménez,No,No
+2026-09-23,3,13,No,Ricaurte,No,No
+2026-10-04,7,21,No,Ricaurte,No,No
+2026-09-12,6,20,No,Ricaurte,No,No
+2026-10-10,6,11,No,Ricaurte,No,No
+2026-10-25,7,15,No,Calle 100,No,No
+2026-09-03,4,18,Si,Portal Américas,Si,Si
+2026-10-03,6,7,No,Portal Américas,No,No
+2026-09-27,7,22,No,Avenida Jiménez,Si,Si
+2026-09-03,4,11,No,Calle 100,No,No
+2026-09-20,7,21,No,Portal Norte,Si,Si
+2026-10-05,1,21,No,Portal Américas,Si,No
+2026-09-15,2,7,Si,Calle 100,No,Si
+2026-10-13,2,17,Si,Calle 76,No,Si
+2026-09-07,1,6,Si,Portal Américas,Si,Si
+2026-09-12,6,11,No,Ricaurte,No,No
+2026-10-30,5,8,Si,Portal Américas,No,No
+2026-09-05,6,9,No,Calle 76,Si,No
+2026-10-03,6,16,No,Avenida Jiménez,Si,Si
+2026-10-31,6,19,No,Calle 76,No,No
+2026-10-22,4,12,No,Avenida Jiménez,Si,No
+2026-09-12,6,16,No,Portal Norte,No,No
+2026-10-08,4,20,No,Portal Norte,No,No
+2026-10-11,7,12,No,Avenida Jiménez,No,No
+2026-10-27,2,15,No,Portal Américas,No,No
+2026-10-08,4,21,No,Ricaurte,No,No
+2026-09-11,5,18,Si,Portal Américas,No,No
+2026-10-17,6,12,No,Avenida Jiménez,Si,Si
+2026-10-03,6,13,No,Portal Norte,No,No
+2026-10-07,3,7,Si,Calle 76,Si,Si
+2026-09-12,6,12,No,Calle 76,Si,Si
+2026-09-30,3,16,No,Avenida Jiménez,Si,No
+2026-09-29,2,20,No,Portal Américas,Si,No
+2026-09-07,1,20,No,Ricaurte,No,No
+2026-09-03,4,6,Si,Portal Norte,No,Si
+2026-09-20,7,10,No,Ricaurte,No,No
+2026-10-14,3,15,No,Portal Norte,No,No
+2026-09-16,3,12,No,Calle 76,Si,No
+2026-10-16,5,6,Si,Portal Norte,No,Si
+2026-09-26,6,9,No,Calle 100,No,Si
+2026-09-03,4,10,No,Calle 76,No,No
+2026-10-23,5,21,No,Calle 100,No,No
+2026-09-15,2,13,No,Portal Américas,Si,No
+2026-09-29,2,11,No,Portal Norte,Si,No
+2026-09-25,5,18,Si,Avenida Jiménez,Si,Si
+2026-09-29,2,15,No,Ricaurte,No,Si
+2026-10-24,6,18,No,Calle 100,No,No
+2026-10-05,1,21,No,Ricaurte,Si,No
+2026-09-12,6,13,No,Avenida Jiménez,Si,No
+2026-09-23,3,19,Si,Avenida Jiménez,Si,Si
+2026-09-16,3,16,No,Ricaurte,Si,No
+2026-10-16,5,21,No,Calle 100,No,Si
+2026-10-13,2,7,Si,Calle 76,Si,Si
+2026-09-11,5,13,No,Ricaurte,No,No
+2026-09-11,5,20,No,Portal Norte,No,No
+2026-09-25,5,6,Si,Calle 100,No,Si
+2026-10-06,2,19,Si,Portal Norte,No,Si
+2026-10-04,7,20,No,Portal Américas,Si,Si
+2026-10-09,5,19,Si,Portal Norte,No,No
+2026-10-26,1,17,Si,Portal Américas,No,Si
+2026-09-15,2,19,Si,Ricaurte,No,No
+2026-09-28,1,18,Si,Ricaurte,No,Si
+2026-10-25,7,6,No,Calle 76,No,No
+2026-09-05,6,15,No,Ricaurte,No,No
+2026-10-17,6,8,No,Ricaurte,No,No
+2026-10-16,5,12,No,Calle 76,Si,No
+2026-10-11,7,10,No,Calle 100,No,No
+2026-10-18,7,9,No,Portal Américas,No,No
+2026-09-23,3,6,Si,Ricaurte,No,Si
+2026-09-16,3,9,No,Calle 100,No,No
+2026-10-08,4,13,No,Avenida Jiménez,Si,No
+2026-10-30,5,20,No,Calle 76,No,No
+2026-09-04,5,9,No,Ricaurte,Si,No
+2026-09-12,6,7,No,Portal Norte,No,Si
+2026-09-18,5,11,No,Portal Américas,No,No
+2026-10-05,1,21,No,Calle 76,Si,No
+2026-10-29,4,13,No,Ricaurte,No,No
+2026-10-16,5,17,Si,Avenida Jiménez,No,Si
+2026-10-17,6,15,No,Calle 100,Si,No
+2026-10-11,7,17,No,Portal Américas,No,No
+2026-10-20,2,5,No,Portal Américas,Si,No
+2026-10-08,4,5,No,Ricaurte,No,No
+2026-10-17,6,17,No,Portal Américas,Si,Si
+2026-10-23,5,19,Si,Portal Américas,Si,Si
+2026-09-28,1,17,Si,Portal Américas,No,No
+2026-10-27,2,5,No,Portal Norte,Si,No
+2026-10-19,1,16,No,Calle 100,No,No
+2026-09-10,4,14,No,Ricaurte,Si,No
+2026-10-23,5,10,No,Ricaurte,No,No
+2026-10-08,4,13,No,Portal Américas,Si,Si
+2026-10-27,2,17,Si,Ricaurte,Si,Si
+2026-09-10,4,15,No,Calle 100,No,No
+2026-10-30,5,22,No,Portal Américas,No,No
+2026-10-12,1,7,Si,Ricaurte,Si,No
+2026-09-26,6,13,No,Avenida Jiménez,No,No
+2026-10-22,4,14,No,Calle 100,Si,No
+2026-09-25,5,13,No,Portal Norte,No,No
+2026-09-08,2,8,Si,Avenida Jiménez,No,Si
+2026-10-21,3,12,No,Portal Norte,No,Si
+2026-10-23,5,8,Si,Portal Américas,No,Si
+2026-09-08,2,6,Si,Calle 76,No,Si
+2026-09-23,3,8,Si,Portal Norte,No,No
+2026-10-10,6,12,No,Calle 100,Si,No
+2026-10-27,2,10,No,Calle 76,Si,Si
+2026-10-03,6,10,No,Calle 76,Si,No
+2026-10-30,5,6,Si,Portal Norte,Si,Si
+2026-09-29,2,7,Si,Portal Norte,Si,Si
+2026-09-18,5,22,No,Calle 76,Si,No
+2026-10-31,6,13,No,Avenida Jiménez,No,No
+2026-10-12,1,12,No,Calle 76,Si,No
+2026-09-09,3,21,No,Ricaurte,Si,No
+2026-09-24,4,19,Si,Portal Norte,No,No
+2026-09-10,4,13,No,Portal Norte,No,No
+2026-10-23,5,11,No,Calle 76,Si,Si
+2026-09-15,2,5,No,Calle 100,Si,No
+2026-09-23,3,9,No,Avenida Jiménez,Si,Si
+2026-10-28,3,19,Si,Portal Norte,No,Si
+2026-09-19,6,21,No,Calle 76,No,No
+2026-09-15,2,12,No,Avenida Jiménez,No,No
+2026-09-01,2,20,No,Ricaurte,No,No
+2026-10-01,4,7,Si,Ricaurte,No,Si
+2026-09-07,1,18,Si,Avenida Jiménez,No,Si
+2026-09-29,2,21,No,Portal Américas,No,No
+2026-09-18,5,16,No,Portal Américas,No,No
+2026-09-17,4,9,No,Portal Norte,No,No
+2026-10-01,4,22,No,Portal Norte,No,Si
+2026-10-31,6,10,No,Portal Américas,No,No
+2026-10-29,4,12,No,Portal Norte,No,No
+2026-10-15,4,16,No,Calle 100,No,No
+2026-10-30,5,17,Si,Calle 76,Si,Si
+2026-10-21,3,18,Si,Calle 76,Si,Si
+2026-09-17,4,17,Si,Ricaurte,No,No
+2026-10-10,6,7,No,Avenida Jiménez,No,No
+2026-10-27,2,16,No,Calle 76,Si,Si
+2026-10-09,5,21,No,Portal Norte,No,No
+2026-09-15,2,22,No,Avenida Jiménez,No,No
+2026-10-10,6,5,No,Portal Norte,No,No
+2026-10-08,4,11,No,Avenida Jiménez,Si,No
+2026-10-02,5,8,Si,Avenida Jiménez,Si,No
+2026-10-28,3,20,No,Calle 100,Si,Si
+2026-10-06,2,6,Si,Calle 76,No,No
+2026-09-17,4,21,No,Calle 76,No,No
+2026-09-22,2,21,No,Calle 76,No,No
+2026-09-20,7,21,No,Ricaurte,No,No
+2026-09-17,4,10,No,Calle 76,No,No
+2026-09-22,2,9,No,Calle 76,No,No
+2026-09-29,2,20,No,Portal Américas,No,No
+2026-09-25,5,6,Si,Portal Norte,Si,Si
+2026-10-30,5,15,No,Portal Norte,Si,No
+2026-09-03,4,18,Si,Portal Norte,Si,Si
+2026-09-21,1,9,No,Portal Norte,No,No
+2026-09-23,3,21,No,Avenida Jiménez,Si,Si
+2026-09-06,7,6,No,Calle 76,No,No
+2026-09-02,3,10,No,Portal Américas,No,No
+2026-10-10,6,11,No,Avenida Jiménez,No,No
+2026-09-03,4,6,Si,Avenida Jiménez,No,No
+2026-10-05,1,8,Si,Avenida Jiménez,No,Si
+2026-10-29,4,6,Si,Calle 100,No,Si
+2026-10-07,3,20,No,Ricaurte,No,No
+2026-10-14,3,7,Si,Calle 76,Si,Si
+2026-10-12,1,10,No,Calle 100,Si,No
+2026-10-31,6,20,No,Portal Norte,Si,No
+2026-09-26,6,11,No,Calle 76,No,No
+2026-09-17,4,7,Si,Calle 100,Si,Si
+2026-09-29,2,18,Si,Calle 76,No,Si
+2026-09-04,5,20,No,Calle 100,No,No
+2026-09-09,3,6,Si,Portal Américas,No,Si
+2026-10-07,3,21,No,Calle 76,No,No
+2026-09-22,2,8,Si,Calle 76,No,Si
+2026-09-13,7,7,No,Calle 100,Si,No
+2026-10-12,1,17,Si,Ricaurte,Si,Si
+2026-09-15,2,17,Si,Portal Américas,No,No
+2026-10-04,7,18,No,Ricaurte,No,Si
+2026-10-29,4,17,Si,Portal Américas,No,Si
+2026-09-15,2,7,Si,Ricaurte,No,Si
+2026-09-22,2,13,No,Calle 100,Si,No
+2026-10-23,5,17,Si,Calle 100,Si,Si
+2026-09-17,4,9,No,Portal Américas,Si,Si
+2026-10-08,4,13,No,Ricaurte,Si,Si
+2026-10-26,1,11,No,Ricaurte,Si,Si
+2026-09-14,1,13,No,Calle 100,Si,Si
+2026-09-11,5,6,Si,Ricaurte,No,Si
+2026-09-17,4,11,No,Portal Américas,No,No
+2026-10-20,2,6,Si,Calle 100,Si,Si
+2026-09-28,1,14,No,Calle 76,No,No
+2026-09-23,3,11,No,Calle 76,No,No
+2026-09-17,4,20,No,Ricaurte,No,No
+2026-09-23,3,9,No,Avenida Jiménez,No,Si
+2026-09-05,6,20,No,Calle 100,No,No
+2026-09-03,4,13,No,Calle 76,No,No
+2026-10-14,3,20,No,Avenida Jiménez,No,No
+2026-09-24,4,20,No,Calle 100,Si,No
+2026-09-26,6,14,No,Portal Norte,No,No
+2026-09-11,5,15,No,Calle 76,Si,No
+2026-09-25,5,8,Si,Avenida Jiménez,No,Si
+2026-09-13,7,8,No,Calle 100,Si,No
+2026-09-12,6,9,No,Calle 100,Si,Si
+2026-09-23,3,15,No,Ricaurte,No,No
+2026-10-26,1,10,No,Avenida Jiménez,Si,No
+2026-10-07,3,10,No,Portal Norte,Si,Si
+2026-09-16,3,9,No,Portal Norte,No,No
+2026-10-06,2,5,No,Portal Norte,No,No
+2026-10-24,6,11,No,Portal Norte,No,No
+2026-09-10,4,9,No,Portal Norte,Si,Si
+2026-09-27,7,13,No,Calle 100,No,No
+2026-10-30,5,10,No,Ricaurte,No,No
+2026-09-26,6,22,No,Avenida Jiménez,No,No
+2026-10-22,4,20,No,Calle 100,No,Si
+2026-09-10,4,12,No,Calle 100,Si,No
+2026-09-10,4,22,No,Calle 76,No,No
+2026-10-19,1,16,No,Portal Norte,No,No
+2026-09-12,6,20,No,Avenida Jiménez,Si,No
+2026-10-16,5,22,No,Calle 100,No,No
+2026-09-08,2,18,Si,Portal Américas,No,Si
+2026-09-29,2,22,No,Avenida Jiménez,No,No
+2026-09-12,6,6,No,Portal Norte,No,No
+2026-09-30,3,10,No,Portal Américas,Si,No
+2026-09-24,4,16,No,Calle 100,No,No
+2026-10-01,4,22,No,Calle 76,Si,Si
+2026-10-09,5,12,No,Calle 76,No,No
+2026-09-06,7,12,No,Avenida Jiménez,Si,Si
+2026-10-24,6,14,No,Avenida Jiménez,Si,Si
+2026-09-14,1,6,Si,Calle 76,Si,Si
+2026-09-14,1,18,Si,Portal Norte,No,Si
+2026-09-16,3,8,Si,Calle 100,Si,Si
+2026-09-25,5,10,No,Portal Norte,Si,No
+2026-10-02,5,16,No,Ricaurte,No,Si
+2026-10-12,1,18,Si,Avenida Jiménez,No,Si
+2026-09-01,2,22,No,Portal Américas,No,No
+2026-10-12,1,11,No,Portal Américas,No,Si
+2026-10-25,7,9,No,Avenida Jiménez,Si,Si
+2026-09-10,4,9,No,Calle 76,Si,Si
+2026-09-06,7,21,No,Portal Norte,No,No
+2026-09-25,5,20,No,Calle 76,No,Si
+2026-09-27,7,12,No,Avenida Jiménez,No,No
+2026-09-13,7,21,No,Portal Américas,No,No
+2026-09-20,7,20,No,Ricaurte,Si,No
+2026-09-16,3,11,No,Calle 76,No,No
+2026-10-07,3,5,No,Portal Norte,Si,Si
+2026-10-21,3,21,No,Portal Américas,No,No
+2026-09-06,7,18,No,Portal Américas,No,No
+2026-09-03,4,9,No,Calle 76,Si,No
+2026-09-23,3,19,Si,Portal Américas,No,No
+2026-09-30,3,7,Si,Avenida Jiménez,No,Si
+2026-09-14,1,16,No,Calle 76,Si,Si
+2026-09-29,2,17,Si,Calle 76,Si,Si
+2026-10-18,7,12,No,Portal Américas,No,No
+2026-09-14,1,6,Si,Portal Norte,No,No
+2026-10-09,5,19,Si,Calle 76,Si,Si
+2026-10-22,4,21,No,Calle 76,No,No
+2026-09-16,3,5,No,Calle 100,No,No
+2026-10-22,4,20,No,Portal Norte,No,No
+2026-10-15,4,18,Si,Calle 100,No,Si
+2026-09-28,1,13,No,Portal Norte,No,No
+2026-10-20,2,20,No,Portal Américas,No,No
+2026-10-27,2,16,No,Portal Norte,Si,No
+2026-10-25,7,12,No,Ricaurte,Si,No
+2026-09-10,4,9,No,Avenida Jiménez,No,No
+2026-10-17,6,15,No,Calle 100,No,No
+2026-10-27,2,8,Si,Calle 100,No,Si
+2026-09-18,5,16,No,Portal Norte,No,No
+2026-09-01,2,7,Si,Avenida Jiménez,Si,Si
+2026-09-26,6,14,No,Portal Américas,No,No
+2026-10-19,1,16,No,Avenida Jiménez,No,No
+2026-10-01,4,10,No,Calle 76,No,No
+2026-10-15,4,6,Si,Avenida Jiménez,No,No
+2026-09-06,7,19,No,Portal Norte,Si,Si
+2026-10-16,5,17,Si,Portal Américas,Si,No
+2026-09-15,2,13,No,Calle 100,Si,Si
+2026-09-06,7,15,No,Calle 76,No,No
+2026-10-22,4,22,No,Calle 100,No,No
+2026-10-06,2,22,No,Avenida Jiménez,Si,Si
+2026-10-07,3,16,No,Calle 100,No,No
+2026-09-23,3,10,No,Portal Américas,No,No
+2026-09-30,3,18,Si,Calle 100,No,Si
+2026-10-11,7,13,No,Calle 76,No,No
+2026-10-08,4,15,No,Avenida Jiménez,Si,No
+2026-10-12,1,7,Si,Calle 100,No,Si
+2026-10-18,7,20,No,Calle 76,Si,Si
+2026-09-22,2,5,No,Calle 100,No,No
+2026-10-31,6,9,No,Calle 100,No,No
+2026-10-10,6,6,No,Calle 100,Si,Si
+2026-10-13,2,8,Si,Calle 76,Si,Si
+2026-10-31,6,10,No,Portal Américas,Si,No
+2026-10-07,3,12,No,Avenida Jiménez,No,Si
+2026-10-02,5,16,No,Ricaurte,No,No
+2026-10-28,3,7,Si,Ricaurte,No,Si
+2026-10-15,4,21,No,Calle 100,No,No
+2026-10-08,4,16,No,Ricaurte,Si,Si
+2026-10-16,5,11,No,Calle 100,No,No
+2026-09-16,3,21,No,Ricaurte,Si,No
+2026-09-27,7,10,No,Calle 100,No,No
+2026-10-03,6,22,No,Portal Norte,Si,Si
+2026-10-06,2,7,Si,Portal Norte,No,Si
+2026-09-15,2,16,No,Calle 76,Si,Si
+2026-09-17,4,18,Si,Calle 76,Si,Si
+2026-10-06,2,6,Si,Portal Américas,No,Si
+2026-10-11,7,15,No,Calle 76,No,No
+2026-10-18,7,17,No,Calle 76,No,No
+2026-10-14,3,8,Si,Ricaurte,Si,Si
+2026-10-16,5,8,Si,Avenida Jiménez,No,Si
+2026-10-11,7,5,No,Calle 100,No,No
+2026-10-31,6,11,No,Calle 76,No,No
+2026-09-19,6,19,No,Avenida Jiménez,Si,No
+2026-10-16,5,21,No,Calle 100,Si,No
+2026-09-06,7,5,No,Portal Norte,No,No
+2026-10-10,6,19,No,Calle 100,Si,Si
+2026-10-29,4,18,Si,Calle 100,Si,Si
+2026-10-13,2,17,Si,Avenida Jiménez,Si,Si
+2026-09-16,3,20,No,Portal Norte,No,No
+2026-10-02,5,16,No,Portal Norte,Si,No
+2026-10-13,2,8,Si,Calle 100,Si,Si
+2026-09-14,1,18,Si,Portal Norte,Si,Si
+2026-10-19,1,17,Si,Avenida Jiménez,No,Si
+2026-10-22,4,7,Si,Ricaurte,Si,Si
+2026-10-08,4,11,No,Ricaurte,Si,No
+2026-09-30,3,14,No,Calle 76,No,No
+2026-10-16,5,19,Si,Avenida Jiménez,Si,Si
+2026-09-23,3,18,Si,Portal Américas,No,No
+2026-10-20,2,13,No,Calle 100,Si,No
+2026-10-28,3,20,No,Calle 76,Si,No
+2026-09-19,6,13,No,Avenida Jiménez,No,No
+2026-09-21,1,19,Si,Portal Américas,Si,Si
+2026-10-04,7,12,No,Ricaurte,No,No
